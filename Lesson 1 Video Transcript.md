@@ -10,9 +10,9 @@ So think of an app you wish existed, one that would make your life easier, more 
 
 **0:45** You all know me in this class.
 
-Here's a useful example: the flashcard app. As a template exercise, before you build your apps, we're going to build this app quickly. It's just one example of the tools and skills that you can build for itself or to help you build other things.
+Here's a useful example: the flashcard app. As a template exercise, before you build your apps, we're going to build this app quickly. It's just one example of countless apps, tools, and skills that you can build for itself or to help you build other things.
 
-**1:03** Has a class ever moved too slow for you, too fast, or just lost you? That could be a design or interface problem. Here's how this class tries to optimize that out.
+**1:03** If a class ever moved too slow for you, too fast, or just lost you, that could be a design or interface problem. Here's how this class tries to optimize that out.
 
 Why this topic? I have two reasons on screen.
 
@@ -58,7 +58,7 @@ You guys have two ways to interact with me and with each other, and you can go a
 
 **6:01** So see it. Tests check the logic, but you check the reality of what's on screen. If something breaks, a vague report like "it's broken" is going to get the AI to give you another guess, right? Instead, say what you did, what you expected to happen, and what result you got.
 
-**6:19** Then run IDEAL from earlier: identify, define, explore, act, look back. And debug your own thinking as much as you do the AI. This is a communication skill. So be prepared to patch your assumptions and the ambiguous language.
+**6:19** Then run the IDEAL loop from earlier: identify, define, explore, act, look back. And debug your own thinking as much as you do the AI. This is a communication skill. So be prepared to patch your assumptions and the ambiguous language.
 
 **6:33** One of my favorite asks for AI: "What did you decide that I didn't tell you?"
 
